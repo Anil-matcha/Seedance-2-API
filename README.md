@@ -1,4 +1,4 @@
-# Seedance 2.0, Seedance 2.5, Seedance 2.5 Flash & Seedance 2 Mini API: Python Wrapper for ByteDance's AI Video Generator
+# Seedance 2 API & Seedance 2.5 Flash Spicy: Python SDK for ByteDance Video Generation
 
 [![Powered by MuAPI](https://img.shields.io/badge/Powered%20by-MuAPI-6366f1?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMSAxNHYtNGgtMnYtMmg0djZoLTJ6bTAtOFY2aDJ2MmgtMnoiLz48L3N2Zz4=)](https://muapi.ai?utm_source=github&utm_medium=badge&utm_campaign=seedance-2-api)
 
@@ -28,6 +28,10 @@ Here is a comprehensive guide on using Seedance 2.0 API https://medium.com/@anil
 [![How to Access Seedance 2.5 API (Step-by-Step Guide)](https://img.youtube.com/vi/Uszlw7H4VP4/maxresdefault.jpg)](https://www.youtube.com/watch?v=Uszlw7H4VP4)
 
 **[How to Access Seedance 2.5 API (Step-by-Step Guide)](https://www.youtube.com/watch?v=Uszlw7H4VP4)** — a full walkthrough of getting an API key and making your first Seedance 2.5 call via [MuAPI](https://muapi.ai/seedance-2.5?utm_source=github&utm_medium=readme&utm_campaign=seedance-2-api).
+
+## Uncensored Seedance 2 API Options
+
+This SDK documents standard Seedance 2.0/2.5 routes and relaxed-moderation Seedance 2.5 Flash Spicy routes. For dedicated Seedance 2 and 2 Mini Spicy endpoints, see the [Seedance 2 Spicy API](https://github.com/Anil-matcha/Seedance-2-Spicy-API). "Spicy" means reduced automated filtering; provider terms still apply.
 
 ## Related Projects
 
