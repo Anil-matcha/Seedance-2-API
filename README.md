@@ -26,6 +26,39 @@ Here is a comprehensive guide on using Seedance 2.0 API https://medium.com/@anil
 > - 🐎 [HappyHorse 1.0 API](https://github.com/Anil-matcha/HappyHorse-1.0-API) — Alibaba's #1 ranked model (1392 Elo I2V) with native 1080p & integrated audio
 > - 🎬 [Veo 4 API](https://github.com/Anil-matcha/Veo-4-API) — Google DeepMind's native 4K model with audio, character consistency & camera controls
 
+<!-- seedance-2.6-section -->
+## 🎬 Seedance 2.6 API
+
+Seedance 2.6 is live on [MuAPI](https://muapi.ai/seedance-2.6) with text, image, first/last frame, reference, edit and extend video at 720p, 1080p and 4K, 4-30 second clips and native audio.
+
+Base URL `https://api.muapi.ai/api/v1/<endpoint>`, auth header `x-api-key`, then poll `GET /predictions/{request_id}/result`.
+
+- **Standard:** `seedance-2.6-{text-to-video,image-to-video,first-last-frame,reference-to-video,video-edit,video-extend}`
+- **International route:** same names with the `seedance-2.6-intl-` prefix
+- **Spicy (relaxed moderation):** `seedance-2.6-spicy-*`
+
+```bash
+curl -X POST https://api.muapi.ai/api/v1/seedance-2.6-text-to-video \
+  -H "x-api-key: $MUAPI_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"prompt": "A cinematic drone shot over a misty mountain lake at sunrise", "resolution": "1080p", "duration": 8}'
+
+# then poll
+curl https://api.muapi.ai/api/v1/predictions/<request_id>/result -H "x-api-key: $MUAPI_API_KEY"
+```
+
+Price per output second, with a standing 5% off on the standard and international routes:
+
+| Resolution | List | Now |
+|---|---|---|
+| 720p | ~~$0.38~~ | $0.361 |
+| 1080p | ~~$0.95~~ | $0.9025 |
+| 4K | ~~$1.52~~ | $1.444 |
+
+Spicy is list x1.15 ($0.437 / $1.0925 / $1.748 per second) with no discount.
+
+Docs: [Seedance-2.6-API](https://github.com/Anil-matcha/Seedance-2.6-API). Pages: [muapi.ai/seedance-2.6](https://muapi.ai/seedance-2.6) and [muapi.ai/seedance-2.6-spicy](https://muapi.ai/seedance-2.6-spicy).
+
 <!-- seedance-3-seo -->
 ## 🎬 Seedance 3.0 API & Seedance 3.0 Spicy
 
