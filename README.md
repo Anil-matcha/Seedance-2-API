@@ -86,6 +86,7 @@ This SDK documents standard Seedance 2.0/2.5 routes and relaxed-moderation Seeda
 
 ## Related Projects
 
+- [Seedance 2 API on Hugging Face](https://huggingface.co/Muapi/Seedance-2-API) — model card, pricing and OpenAPI file
 - [Seedance-2-Spicy-API](https://github.com/Anil-matcha/Seedance-2-Spicy-API) — Python SDK and MCP server for the relaxed-moderation Seedance 2 Spicy / 2 Mini Spicy tier.
 - [Seedance-2.5-Spicy-API](https://github.com/Anil-matcha/Seedance-2.5-Spicy-API) — Python SDK and MCP server for the relaxed-moderation Seedance 2.5 Spicy tier.
 - [MiniMax-H3-API](https://github.com/Anil-matcha/MiniMax-H3-API) — Python SDK for MiniMax H3 text-to-video, image-to-video, and first/last-frame video generation.
