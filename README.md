@@ -26,6 +26,17 @@ Here is a comprehensive guide on using Seedance 2.0 API https://medium.com/@anil
 > - 🎬 [Veo 4 API](https://github.com/Anil-matcha/Veo-4-API) — Google DeepMind's native 4K model with audio, character consistency & camera controls
 
 <!-- seedance-2.6-section -->
+<!-- packages:start -->
+## 📦 Install
+
+| Model | Use | Install |
+| --- | --- | --- |
+| Seedance 2.0 | JavaScript / TypeScript | [`npm install seedance-2.0-api`](https://www.npmjs.com/package/seedance-2.0-api) |
+| Seedance 2.0 | n8n | community node [`n8n-nodes-seedance-2.0-api`](https://www.npmjs.com/package/n8n-nodes-seedance-2.0-api) |
+
+These call MuAPI's hosted API, which needs a [key](https://muapi.ai/access-keys); every run is billed.
+<!-- packages:end -->
+
 ## 🎬 Seedance 2.6 API
 
 Seedance 2.6 is live on [MuAPI](https://muapi.ai/seedance-2.6) with text, image, first/last frame, reference, edit and extend video at 720p, 1080p and 4K, 4-30 second clips and native audio.
